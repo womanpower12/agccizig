@@ -1,0 +1,15 @@
+body{
+    background-color: rgb(146, 50, 2);
+    background-image: url(gris-neutre.png);
+}
+
+table{text-align: center;
+    margin: auto;
+}
+a{text-decoration: none ;
+color: black;
+font-size: 25px;
+
+
+
+}
